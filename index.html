@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -292,35 +293,6 @@ body::before {
   transform: translateY(-3px);
 }
 
-/* Resume button */
-
-.hero-resume {
-  margin-top: -15px;
-  margin-bottom: 33px;
-}
-
-.resume-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 11px 21px;
-  border: 1px solid var(--purple);
-  border-radius: 7px;
-  color: var(--purple);
-  background: rgba(181,108,255,.06);
-  font-size: .9rem;
-  font-weight: 700;
-  transition: .3s;
-}
-
-.resume-button:hover {
-  background: var(--purple);
-  color: #08060d;
-  box-shadow: 0 0 22px rgba(181,108,255,.4);
-  transform: translateY(-3px);
-}
-
 /* Hero */
 
 .hero {
@@ -416,7 +388,11 @@ body::before {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-  margin-bottom: 33px;
+  margin-bottom: 15px;
+}
+
+.resume-row {
+  margin-bottom: 28px;
 }
 
 .social-links {
@@ -445,8 +421,8 @@ body::before {
 }
 
 .profile-frame {
-  width: min(350px, 78vw);
-  height: 430px;
+  width: min(370px, 82vw);
+  height: 450px;
   padding: 10px;
   position: relative;
   border-radius: 180px 180px 22px 22px;
@@ -474,25 +450,6 @@ body::before {
 
 @keyframes float { 50% { transform: translateY(-13px); } }
 @keyframes rotate { to { transform: rotate(360deg); } }
-
-.float-card {
-  position: absolute;
-  padding: 12px 15px;
-  border: 1px solid var(--border);
-  background: rgba(17,13,26,.95);
-  border-radius: 9px;
-  font-size: .78rem;
-  box-shadow: 0 0 20px rgba(181,108,255,.13);
-  animation: float 4s ease-in-out infinite;
-}
-
-.float-card i {
-  color: var(--purple);
-  margin-right: 7px;
-}
-
-.float-one { top: 75px; left: -35px; }
-.float-two { bottom: 65px; right: -35px; animation-delay: -2s; }
 
 /* About */
 
@@ -663,7 +620,9 @@ body::before {
   box-shadow: 0 15px 40px rgba(100,30,160,.2);
 }
 
-.project-card.hidden { display: none; }
+.project-card.hidden {
+  display: none;
+}
 
 .project-image {
   height: 220px;
@@ -682,7 +641,9 @@ body::before {
   transform: scale(1.07);
 }
 
-.project-content { padding: 23px; }
+.project-content {
+  padding: 23px;
+}
 
 .project-type {
   color: var(--purple);
@@ -1259,7 +1220,7 @@ footer {
 
 @media (max-width: 900px) {
   .hero-grid { gap: 35px; }
-  .profile-frame { height: 370px; }
+  .profile-frame { height: 390px; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-layout { grid-template-columns: 1fr; }
 }
@@ -1297,8 +1258,8 @@ footer {
   .hero-content { order: 1; }
 
   .profile-frame {
-    width: 245px;
-    height: 305px;
+    width: 260px;
+    height: 320px;
   }
 
   .hero-description {
@@ -1309,10 +1270,7 @@ footer {
   .hero-actions,
   .social-links { justify-content: center; }
 
-  .hero-resume { text-align: center; }
-
-  .float-one { left: -18px; }
-  .float-two { right: -18px; }
+  .resume-row { text-align: center; }
 
   .about-grid {
     grid-template-columns: 1fr;
@@ -1357,11 +1315,6 @@ footer {
   .contact-info,
   .contact-form { padding: 19px; }
 
-  .float-card {
-    font-size: .68rem;
-    padding: 9px 10px;
-  }
-
   .floating-contact {
     right: 15px;
     bottom: 15px;
@@ -1403,7 +1356,7 @@ footer {
 <!-- NAVIGATION -->
 <nav class="navbar">
   <div class="container nav-inner">
-    <a href="#home" class="logo">MK<span>.</span></a>
+    <a href="#home" class="logo">Mangesh<span>.</span></a>
 
     <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
       <i class="fas fa-bars"></i>
@@ -1428,22 +1381,25 @@ footer {
     <div class="hero-content">
       <div class="hero-badge">
         <span class="badge-dot"></span>
-        SOFTWARE DEVELOPMENT PORTFOLIO
+        PORTFOLIO
       </div>
 
       <h1>
-        Turning ideas into
-        <span class="gradient-text">practical software solutions.</span>
-      </h1>
+        Mangesh Kanse, <br>
+        </h1><h2>
+        <span class="gradient-text">WELCOME TO MY PORTFOLIO</span>
+      </h2>
 
       <div class="hero-role">
         I'm a <span id="typing"></span><span class="cursor"></span>
       </div>
 
       <p class="hero-description">
-        I'm Mangesh Kanse. I develop web applications and Python-powered
-        solutions, combining software development, problem-solving and
-        data-driven thinking to build useful digital products.
+        I'm Mangesh Kanse. I enjoy building modern web applications, 
+        exploring Python and machine learning, and
+         solving real-world problems through technology. 
+         I am continuously learning new skills and developing practical 
+         projects to improve my technical abilities.
       </p>
 
       <div class="hero-actions">
@@ -1456,11 +1412,9 @@ footer {
       </div>
 
       <!-- RESUME BUTTON -->
-      <div class="hero-resume">
-        <a href="resume.pdf" class="resume-button" target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-file-pdf"></i>
-          Resume
-          <i class="fas fa-arrow-up-right-from-square"></i>
+      <div class="resume-row">
+        <a href="resume.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-file-pdf"></i> Resume
         </a>
       </div>
 
@@ -1475,8 +1429,6 @@ footer {
       <div class="profile-frame">
         <img src="profile.jpeg" alt="Mangesh Kanse" onerror="this.style.display='none'">
       </div>
-      <div class="float-card float-one"><i class="fas fa-code"></i> Building with code</div>
-      <div class="float-card float-two"><i class="fas fa-lightbulb"></i> Ideas into solutions</div>
     </div>
 
   </div>
@@ -1485,14 +1437,14 @@ footer {
 <!-- ABOUT -->
 <section class="section" id="about">
   <div class="container reveal">
-    <div class="section-label">01 / About Me</div>
-    <h2 class="section-title">A little about <span class="accent">me.</span></h2>
+   <div class="section-label">01 / ABOUT ME</div>
+    <h2 class="section-title">About <span class="accent">Myself</span></h2>
     <p class="section-description">Engineering knowledge, development skills and curiosity.</p>
 
     <div class="about-grid">
       <div class="about-text">
         <p>
-          I am Mangesh Kanse, an Electronics and Telecommunication Engineering
+          I am Mangesh Kanse, an EXTC Engineering
           professional with a strong interest in software development,
           full-stack applications and Python-based technologies.
         </p>
@@ -1547,8 +1499,8 @@ footer {
       <div class="skill-card"><i class="fas fa-code"></i><h3>Frontend</h3><p>HTML, CSS, JavaScript, React, Vite</p></div>
       <div class="skill-card"><i class="fas fa-server"></i><h3>Backend</h3><p>Node.js, Express.js, Flask, REST APIs</p></div>
       <div class="skill-card"><i class="fas fa-database"></i><h3>Database</h3><p>MongoDB, SQL, DBMS</p></div>
-      <div class="skill-card"><i class="fas fa-chart-line"></i><h3>Data Science</h3><p>Pandas, NumPy, Matplotlib</p></div>
-      <div class="skill-card"><i class="fas fa-robot"></i><h3>Machine Learning</h3><p>Regression, model training, feature engineering</p></div>
+      <div class="skill-card"><i class="fas fa-chart-line"></i><h3>Data Science</h3><p>Pandas, NumPy, Matplotlib, etc. </p></div>
+      <div class="skill-card"><i class="fas fa-robot"></i><h3>Machine Learning</h3><p>Regression, model training, feature engineering, etc. </p></div>
       <div class="skill-card"><i class="fab fa-git-alt"></i><h3>Tools</h3><p>Git, GitHub, VS Code, Postman</p></div>
       <div class="skill-card"><i class="fab fa-microsoft"></i><h3>Cloud & Productivity</h3><p>Microsoft Azure, Excel, Google Sheets</p></div>
     </div>
@@ -1571,7 +1523,7 @@ footer {
       <div class="project-filters" role="group" aria-label="Filter projects by category">
 
         <button class="filter-btn active" data-filter="all" aria-pressed="true">
-          <i class="fas fa-th-large"></i> All Projects
+          <i class="fas fa-th-large"></i> All
         </button>
 
         <button class="filter-btn" data-filter="web" aria-pressed="false">
@@ -1579,7 +1531,7 @@ footer {
         </button>
 
         <button class="filter-btn" data-filter="ml" aria-pressed="false">
-          <i class="fas fa-brain"></i> Machine Learning
+          <i class="fas fa-brain"></i> AI/ML
         </button>
 
         <button class="filter-btn" data-filter="datascience" aria-pressed="false">
@@ -1587,12 +1539,12 @@ footer {
         </button>
 
         <button class="filter-btn" data-filter="python" aria-pressed="false">
-          <i class="fab fa-python"></i> Python Development
+          <i class="fab fa-python"></i> Python
         </button>
       </div>
 
       <div class="project-count">
-        Showing <span id="visibleCount">4</span> projects
+        Showing <span id="visibleCount">5</span> projects
       </div>
     </div>
 
@@ -1605,8 +1557,8 @@ footer {
         </div>
 
         <div class="project-content">
-          <div class="project-type">WEB · E-COMMERCE</div>
-          <h3>TechKart – E-Commerce Platform</h3>
+          <div class="project-type">FULL STACK · E-COMMERCE</div>
+          <h3>TechKart : E-Commerce Platform</h3>
           <p>
             A full-stack e-commerce web application featuring product
             browsing, user authentication, shopping workflows, order
@@ -1629,17 +1581,50 @@ footer {
         </div>
       </article>
 
-      <!-- WEB PROJECT 2 + MACHINE LEARNING -->
-      <article class="project-card" data-category="web ml">
+      <!-- WEB PROJECT 2 -->
+      <article class="project-card" data-category="web">
+        <div class="project-placeholder">
+          <i class="fas fa-laptop-code"></i>
+          <span>HTML · CSS · JAVASCRIPT</span>
+        </div>
+
+        <div class="project-content">
+          <div class="project-type">WEB DEVELOPMENT · PORTFOLIO</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A responsive personal portfolio website showcasing my profile,
+            technical skills, projects, experience, education and contact
+            information with interactive elements and animations.
+          </p>
+
+          <div class="tech-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            <span>Responsive Design</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://mangesh587.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <a href="https://github.com/mangesh587" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> GitHub Profile
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- MACHINE LEARNING PROJECT -->
+      <article class="project-card" data-category="ml">
         <div class="project-image">
           <img src="house.jpeg" alt="House price prediction application" onerror="this.style.display='none'">
         </div>
 
         <div class="project-content">
-          <div class="project-type">WEB · MACHINE LEARNING</div>
-          <h3>House Price Prediction</h3>
+          <div class="project-type">ML · PREDICTION</div>
+          <h3>House Price Prediction using ML</h3>
           <p>
-            A predictive web application that estimates property prices using
+            These project, developed during Microsoft Elevate internship. 
+            A predictive application that estimates property prices using
             housing-related input features. The project applies data
             preprocessing and regression models to generate predictions.
           </p>
@@ -1735,7 +1720,7 @@ footer {
     <div class="timeline">
       <div class="timeline-item">
         <h3>Python Internship – Pinnacle</h3>
-        <div class="timeline-meta">INTERNSHIP · 2 MONTHS</div>
+        <div class="timeline-meta">INTERNSHIP | 2 MONTHS</div>
         <p>
           Worked with Python libraries including Pandas and NumPy,
           explored data handling and practiced programming through
@@ -1744,19 +1729,21 @@ footer {
       </div>
 
       <div class="timeline-item">
-        <h3>Microsoft Azure Internship</h3>
-        <div class="timeline-meta">INTERNSHIP / TRAINING</div>
+        <h3>WEB DEVELOPMENT INTERNSHIP – CODEC TECHNOLOGY</h3>
+        <div class="timeline-meta">4-WEEK PROGRAM | 1 MONTH</div>
         <p>
-          Gained exposure to Microsoft Azure and cloud technology concepts.
-          Add your specific project responsibilities here when available.
+          Worked with HTML, CSS, JavaScript, and modern web technologies, 
+          developed responsive web pages, and practiced frontend and 
+          backend development through hands-on projects.
         </p>
       </div>
+    </div>
 
       <div class="timeline-item">
-        <h3>Microsoft Elevate & AICTE – AI/ML</h3>
-        <div class="timeline-meta">4-WEEK PROGRAM</div>
+        <h3>AI/ML – Microsoft Elevate & AICTE</h3>
+        <div class="timeline-meta">4-WEEK PROGRAM | 1 MONTH</div>
         <p>
-          Participated in an AI and machine learning learning program
+          Participated in an AI and ML learning program
           focused on foundational knowledge and practical concepts.
         </p>
       </div>
@@ -1772,8 +1759,8 @@ footer {
 
     <div class="cert-grid">
       <div class="cert-card"><i class="fas fa-certificate"></i><h3>Python for Data Science</h3><p>Infosys Springboard</p></div>
-      <div class="cert-card"><i class="fas fa-cloud"></i><h3>Microsoft Azure</h3><p>Microsoft Azure Internship</p></div>
-      <div class="cert-card"><i class="fas fa-tasks"></i><h3>CAPM</h3><p>Simplilearn SkillUp</p></div>
+      <div class="cert-card"><i class="fas fa-cloud"></i><h3>Microsoft AI/ML and emerging technologies</h3><p>Microsoft Elevate Internship</p></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><h3>Web Development</h3><p>Simplilearn SkillUp and Codec Technology</p></div>
       <div class="cert-card"><i class="fab fa-java"></i><h3>Java Programming</h3><p>Spoken Tutorial – IIT Bombay</p></div>
       <div class="cert-card"><i class="fas fa-brain"></i><h3>AI / ML Program</h3><p>Microsoft Elevate & AICTE</p></div>
     </div>
@@ -1784,7 +1771,7 @@ footer {
 <section class="section" id="education">
   <div class="container reveal">
     <div class="section-label">06 / Education</div>
-    <h2 class="section-title">Academic <span class="accent">background.</span></h2>
+    <h2 class="section-title">Academic <span class="accent">Background.</span></h2>
 
     <div class="education-list">
       <div class="education-card">
@@ -1792,7 +1779,7 @@ footer {
         <div>
           <h3>B.E. – Electronics & Telecommunication Engineering</h3>
           <p>Don Bosco Institute of Technology</p>
-          <p class="education-year">2024 – 2027</p>
+          <p class="education-year">2024 – 2027 | CGPA: 7.0</p>
         </div>
       </div>
 
@@ -1801,7 +1788,7 @@ footer {
         <div>
           <h3>Diploma – Information Technology</h3>
           <p>Saraswati Institute of Technology, Kharghar</p>
-          <p class="education-year">2022 – 2024 · 76.63%</p>
+          <p class="education-year">2022 – 2024 | 76.63%</p>
         </div>
       </div>
 
@@ -1810,7 +1797,7 @@ footer {
         <div>
           <h3>Secondary School Certificate (SSC)</h3>
           <p>10th Standard</p>
-          <p class="education-year">85%</p>
+          <p class="education-year">84%</p>
         </div>
       </div>
     </div>
@@ -1823,7 +1810,7 @@ footer {
 
     <div class="contact-heading">
       <div class="section-label">07 / Get In Touch</div>
-      <h2 class="section-title">Let's create something <span class="gradient-text">great together.</span></h2>
+      <h2 class="section-title">Contact <span class="gradient-text">Details.</span></h2>
       <p class="section-description">
         Have an opportunity, project idea or collaboration in mind?
         Send me a message. I'd be glad to connect.
@@ -1910,10 +1897,7 @@ footer {
           </button>
         </div>
 
-        <p class="form-note">
-          <i class="fas fa-shield-alt"></i>
-          Your message is prepared in your default email application. No form data is stored on this website.
-        </p>
+       
       </form>
 
     </div>
@@ -1922,10 +1906,7 @@ footer {
 
 <!-- FOOTER -->
 <footer>
-  <div class="container footer-inner">
-    <p>© <span id="year"></span> Mangesh Kanse. All rights reserved.</p>
-    <p>Designed with <span>HTML, CSS & JavaScript</span>.</p>
-  </div>
+  
 </footer>
 
 <!-- FLOATING CONTACT BUTTON -->
@@ -1962,11 +1943,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 
 // TYPING EFFECT
 const roles = [
-  "Software Developer",
-  "Full Stack Developer",
-  "Python Developer",
-  "Data Science Enthusiast",
-  "Machine Learning Enthusiast"
+"Web Developer | Python Developer | AI/ML | Data Science"
 ];
 
 let roleIndex = 0;
@@ -2011,10 +1988,7 @@ function filterProjects(category) {
   let count = 0;
 
   projectCards.forEach((card, index) => {
-    // Supports multiple categories on one project.
-    // Example: "web ml" appears in both Web and Machine Learning.
-    const categories = card.dataset.category.split(/\s+/);
-    const matches = category === "all" || categories.includes(category);
+    const matches = category === "all" || card.dataset.category === category;
 
     card.classList.toggle("hidden", !matches);
 
